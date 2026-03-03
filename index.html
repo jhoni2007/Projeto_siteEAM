@@ -53,74 +53,6 @@
       <p>"Quem se organiza nao se atrapalha." Metodo central do Planner DCT Educacional 2026.</p>
     </section>
 
-    <section class="section container reveal" id="login">
-      <div class="section-head">
-        <p class="tag">Area de login</p>
-        <h2>Acesse sua conta e acompanhe seu material</h2>
-      </div>
-      <div class="login-wrap">
-        <article class="login-panel">
-          <p class="login-copy">
-            Entre com seu e-mail de compra para liberar seu acompanhamento e manter seu progresso salvo.
-          </p>
-          <form id="login-form" class="login-form" novalidate>
-            <label for="login-email">E-mail</label>
-            <input id="login-email" name="email" type="email" placeholder="seuemail@dominio.com" required />
-
-            <label for="login-password">Senha</label>
-            <input id="login-password" name="password" type="password" placeholder="Digite sua senha" minlength="6" required />
-
-            <div class="login-row">
-              <label class="check-inline" for="login-remember">
-                <input id="login-remember" name="remember" type="checkbox" />
-                Manter conectado
-              </label>
-              <button class="btn btn-primary" type="submit">Entrar agora</button>
-            </div>
-            <p id="login-feedback" class="login-feedback" aria-live="polite"></p>
-          </form>
-        </article>
-        <article class="login-panel">
-          <h3>Crie seu cadastro</h3>
-          <p class="login-copy">
-            Nao tem conta ainda? Cadastre-se para salvar seu acesso e entrar mais rapido nas proximas visitas.
-          </p>
-          <form id="register-form" class="login-form" novalidate>
-            <label for="register-name">Nome</label>
-            <input id="register-name" name="name" type="text" placeholder="Seu nome completo" required />
-
-            <label for="register-email">E-mail</label>
-            <input id="register-email" name="email" type="email" placeholder="seuemail@dominio.com" required />
-
-            <label for="register-password">Senha</label>
-            <input id="register-password" name="password" type="password" placeholder="Crie uma senha" minlength="6" required />
-
-            <label for="register-confirm-password">Confirmar senha</label>
-            <input id="register-confirm-password" name="confirmPassword" type="password" placeholder="Repita sua senha" minlength="6" required />
-
-            <label class="check-inline" for="register-terms">
-              <input id="register-terms" name="terms" type="checkbox" />
-              Concordo com os termos de uso da plataforma
-            </label>
-
-            <button class="btn btn-primary" type="submit">Criar cadastro</button>
-            <p id="register-feedback" class="login-feedback" aria-live="polite"></p>
-          </form>
-        </article>
-        <article class="login-panel">
-          <h3>Status da conta</h3>
-          <p id="login-status">Voce ainda nao fez login.</p>
-          <div class="login-actions">
-            <a class="btn btn-ghost" href="#ofertas">Ver ofertas</a>
-            <button id="logout-btn" class="btn btn-outline" type="button" hidden>Sair da conta</button>
-          </div>
-          <p class="login-hint">
-            Dica: este login e de interface dentro da pagina para organizar a experiencia do usuario.
-          </p>
-        </article>
-      </div>
-    </section>
-
     <section class="section container photo-showcase reveal" id="criador">
       <div class="section-head">
         <p class="tag">Autor do metodo</p>
@@ -222,34 +154,67 @@
       <div class="container">
         <div class="section-head">
           <p class="tag">Escolha sua versao</p>
-          <h2>Mesmo metodo, dois formatos para seu perfil</h2>
+          <h2>3 metodos de pagamento para perfis diferentes</h2>
+        </div>
+
+        <div class="product-showcase">
+          <figure class="product-shot">
+            <img src="assets/images/produto-planner-aberto.png" alt="Planner aberto com visao mensal de organizacao." loading="lazy" />
+            <figcaption>
+              <p class="product-label">Produto em uso</p>
+              <h3>Planner DCT em rotina real</h3>
+            </figcaption>
+          </figure>
+          <figure class="product-shot">
+            <img src="assets/images/produto-capa.png" alt="Capa oficial do Cafe com Contador DCT Planner 2026." loading="lazy" />
+            <figcaption>
+              <p class="product-label">Edicao 2026</p>
+              <h3>Capa oficial do produto</h3>
+            </figcaption>
+          </figure>
         </div>
 
         <div class="pricing-grid">
           <article class="price-card">
-            <p class="plan">Versao Digital</p>
-            <h3>PDF Interativo</h3>
-            <p class="price">R$ 147</p>
+            <p class="plan">Versao Basic</p>
+            <h3>Entrada</h3>
+            <p class="price">R$ 97</p>
+            <p class="installment">ou 10x de R$ 9,70 no cartao</p>
             <ul>
-              <li>Download imediato apos pagamento</li>
+              <li>Planner digital essencial</li>
               <li>Uso no tablet, celular ou computador</li>
-              <li>Atualizacoes de versao sem custo</li>
-              <li>Ideal para quem quer comecar hoje</li>
+              <li>Controle mensal de rotina contabil</li>
+              <li>Ideal para comecar com baixo investimento</li>
             </ul>
-            <a class="btn btn-primary" href="https://seu-checkout-digital.com" target="_blank" rel="noopener noreferrer">Comprar digital</a>
+            <a class="btn btn-primary" href="https://seu-checkout-basic.com" target="_blank" rel="noopener noreferrer">Comprar Basic</a>
           </article>
 
           <article class="price-card featured">
-            <p class="plan">Versao Fisica</p>
-            <h3>Edicao Impressa Premium</h3>
-            <p class="price">R$ 197</p>
+            <p class="plan">Versao Plus</p>
+            <h3>Plano mais vendido</h3>
+            <p class="price">R$ 147</p>
+            <p class="installment">ou 10x de R$ 14,70 no cartao</p>
             <ul>
-              <li>Planner impresso com acabamento profissional</li>
-              <li>Experiencia tatil para foco profundo</li>
-              <li>Acompanha versao digital de apoio</li>
-              <li>Envio para todo Brasil</li>
+              <li>Planner digital completo</li>
+              <li>Calendario mensal e anual de obrigacoes</li>
+              <li>Checklist de execucao e acompanhamento</li>
+              <li>Melhor equilibrio entre preco e entrega</li>
             </ul>
-            <a class="btn btn-light" href="https://seu-checkout-fisico.com" target="_blank" rel="noopener noreferrer">Quero versao fisica</a>
+            <a class="btn btn-light" href="https://seu-checkout-plus.com" target="_blank" rel="noopener noreferrer">Comprar Plus</a>
+          </article>
+
+          <article class="price-card">
+            <p class="plan">Versao Premium</p>
+            <h3>Dono de escritorio</h3>
+            <p class="price">R$ 197</p>
+            <p class="installment">ou 10x de R$ 19,70 no cartao</p>
+            <ul>
+              <li>Versao para lideranca e gestao de equipe</li>
+              <li>Material completo para operacao do escritorio</li>
+              <li>Organizacao estrategica para escala</li>
+              <li>Foco em dono de escritorio contabil</li>
+            </ul>
+            <a class="btn btn-primary" href="https://seu-checkout-premium.com" target="_blank" rel="noopener noreferrer">Comprar Premium</a>
           </article>
         </div>
       </div>
@@ -269,57 +234,6 @@
           <img src="assets/images/foto-01.jpeg" alt="Foto profissional do autor em ambiente corporativo." loading="lazy" />
           <figcaption>Visao estrategica e execucao consistente</figcaption>
         </figure>
-      </div>
-    </section>
-
-    <section class="section container reveal" id="propostas">
-      <div class="section-head">
-        <p class="tag">Propostas de venda</p>
-        <h2>Modelos de oferta para vender mais o planner</h2>
-      </div>
-      <div class="proposal-grid">
-        <article class="proposal-card">
-          <p class="plan">Proposta 1</p>
-          <h3>Oferta de entrada - Digital</h3>
-          <p class="proposal-price">R$ 147</p>
-          <ul class="obligation-list">
-            <li>Planner digital completo</li>
-            <li>Calendario mensal e anual de obrigacoes</li>
-            <li>Checklist de execucao e controle de entregas</li>
-            <li>Acesso imediato apos pagamento</li>
-          </ul>
-          <div class="proposal-action">
-            <a class="btn btn-primary" href="https://seu-checkout-digital.com" target="_blank" rel="noopener noreferrer">Ativar proposta 1</a>
-          </div>
-        </article>
-        <article class="proposal-card proposal-highlight">
-          <p class="plan">Proposta 2</p>
-          <h3>Oferta principal - Fisico + Digital</h3>
-          <p class="proposal-price">R$ 197</p>
-          <ul class="obligation-list">
-            <li>Planner fisico premium + versao digital</li>
-            <li>Experiencia completa para foco diario</li>
-            <li>Metodo de implementacao por rotina mensal</li>
-            <li>Maior valor percebido para conversao</li>
-          </ul>
-          <div class="proposal-action">
-            <a class="btn btn-light" href="https://seu-checkout-fisico.com" target="_blank" rel="noopener noreferrer">Ativar proposta 2</a>
-          </div>
-        </article>
-        <article class="proposal-card">
-          <p class="plan">Proposta 3</p>
-          <h3>Oferta consultiva - Combo escritorio</h3>
-          <p class="proposal-price">Sob consulta</p>
-          <ul class="obligation-list">
-            <li>Lote para equipe contabil</li>
-            <li>Pack digital para padrao interno</li>
-            <li>Suporte por WhatsApp para implantacao</li>
-            <li>Indicado para aumentar ticket medio</li>
-          </ul>
-          <div class="proposal-action">
-            <a class="btn btn-ghost" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">Ativar proposta 3</a>
-          </div>
-        </article>
       </div>
     </section>
 
@@ -381,9 +295,77 @@
       <h2>Comece hoje com o Planner Cafe com Contador DCT Educacional</h2>
       <div class="hero-actions">
         <a class="btn btn-primary" href="https://seu-checkout-digital.com" target="_blank" rel="noopener noreferrer">Garantir versao digital</a>
-        <a class="btn btn-ghost" href="https://wa.me/5500000000000" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+        <a class="btn btn-ghost" href="https://wa.me/5511992290852" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
       </div>
       <p class="footnote">Pagina criada para venda direta do Planner 2026. <span id="current-year"></span></p>
+    </section>
+
+    <section class="section container reveal" id="login">
+      <div class="section-head">
+        <p class="tag">Area de login</p>
+        <h2>Acesse sua conta e acompanhe seu material</h2>
+      </div>
+      <div class="login-wrap">
+        <article class="login-panel">
+          <p class="login-copy">
+            Entre com seu e-mail de compra para liberar seu acompanhamento e manter seu progresso salvo.
+          </p>
+          <form id="login-form" class="login-form" novalidate>
+            <label for="login-email">E-mail</label>
+            <input id="login-email" name="email" type="email" placeholder="seuemail@dominio.com" required />
+
+            <label for="login-password">Senha</label>
+            <input id="login-password" name="password" type="password" placeholder="Digite sua senha" minlength="6" required />
+
+            <div class="login-row">
+              <label class="check-inline" for="login-remember">
+                <input id="login-remember" name="remember" type="checkbox" />
+                Manter conectado
+              </label>
+              <button class="btn btn-primary" type="submit">Entrar agora</button>
+            </div>
+            <p id="login-feedback" class="login-feedback" aria-live="polite"></p>
+          </form>
+        </article>
+        <article class="login-panel">
+          <h3>Crie seu cadastro</h3>
+          <p class="login-copy">
+            Nao tem conta ainda? Cadastre-se para salvar seu acesso e entrar mais rapido nas proximas visitas.
+          </p>
+          <form id="register-form" class="login-form" novalidate>
+            <label for="register-name">Nome</label>
+            <input id="register-name" name="name" type="text" placeholder="Seu nome completo" required />
+
+            <label for="register-email">E-mail</label>
+            <input id="register-email" name="email" type="email" placeholder="seuemail@dominio.com" required />
+
+            <label for="register-password">Senha</label>
+            <input id="register-password" name="password" type="password" placeholder="Crie uma senha" minlength="6" required />
+
+            <label for="register-confirm-password">Confirmar senha</label>
+            <input id="register-confirm-password" name="confirmPassword" type="password" placeholder="Repita sua senha" minlength="6" required />
+
+            <label class="check-inline" for="register-terms">
+              <input id="register-terms" name="terms" type="checkbox" />
+              Concordo com os termos de uso da plataforma
+            </label>
+
+            <button class="btn btn-primary" type="submit">Criar cadastro</button>
+            <p id="register-feedback" class="login-feedback" aria-live="polite"></p>
+          </form>
+        </article>
+        <article class="login-panel">
+          <h3>Status da conta</h3>
+          <p id="login-status">Voce ainda nao fez login.</p>
+          <div class="login-actions">
+            <a class="btn btn-ghost" href="#ofertas">Ver ofertas</a>
+            <button id="logout-btn" class="btn btn-outline" type="button" hidden>Sair da conta</button>
+          </div>
+          <p class="login-hint">
+            Dica: este login e de interface dentro da pagina para organizar a experiencia do usuario.
+          </p>
+        </article>
+      </div>
     </section>
   </main>
 

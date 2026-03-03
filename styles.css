@@ -426,10 +426,72 @@ span {
     linear-gradient(180deg, #040b1c 0%, #060f27 100%);
 }
 
+.product-showcase {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.product-shot {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  border-radius: 20px;
+  min-height: 290px;
+  border: 1px solid rgba(137, 170, 247, 0.42);
+  box-shadow: var(--shadow);
+}
+
+.product-shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.95) contrast(1.06) brightness(0.82);
+  transition: transform 0.6s ease, filter 0.4s ease;
+}
+
+.product-shot::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(8, 18, 46, 0.1) 0%, rgba(8, 18, 46, 0.75) 72%, rgba(8, 18, 46, 0.9) 100%);
+  z-index: 1;
+}
+
+.product-shot figcaption {
+  position: absolute;
+  left: 0.9rem;
+  right: 0.9rem;
+  bottom: 0.9rem;
+  z-index: 2;
+}
+
+.product-label {
+  margin: 0 0 0.3rem;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #aecdff;
+  font-weight: 700;
+}
+
+.product-shot figcaption h3 {
+  margin: 0;
+  font-size: 1.35rem;
+  color: #f3f8ff;
+}
+
+.product-shot:hover img {
+  transform: scale(1.04);
+  filter: saturate(1) contrast(1.08) brightness(0.92);
+}
+
 .pricing-grid {
   display: grid;
   gap: 1rem;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .price-card {
@@ -458,6 +520,13 @@ span {
   font-size: 2.5rem;
   font-weight: 700;
   color: #f7fbff;
+}
+
+.installment {
+  margin: -0.18rem 0 0.85rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #bad2ff;
 }
 
 .price-card ul {
@@ -698,6 +767,10 @@ summary {
   .pricing-grid,
   .proposal-grid,
   .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .product-showcase {
     grid-template-columns: 1fr;
   }
 
