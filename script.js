@@ -14,6 +14,39 @@ const observer = new IntersectionObserver(
 
 revealNodes.forEach((node) => observer.observe(node));
 
+const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+if (!prefersReducedMotion) {
+  const root = document.documentElement;
+  const maxShift = 160;
+  const depth = 0.18;
+  let targetShift = 0;
+  let currentShift = 0;
+  let rafId = 0;
+
+  const animateParallax = () => {
+    currentShift += (targetShift - currentShift) * 0.12;
+    root.style.setProperty('--bg-parallax-y', `${currentShift.toFixed(2)}px`);
+
+    if (Math.abs(targetShift - currentShift) > 0.1) {
+      rafId = window.requestAnimationFrame(animateParallax);
+    } else {
+      rafId = 0;
+    }
+  };
+
+  const onScroll = () => {
+    targetShift = Math.min(window.scrollY * depth, maxShift);
+    if (!rafId) {
+      rafId = window.requestAnimationFrame(animateParallax);
+    }
+  };
+
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+}
+
 const yearNode = document.getElementById('current-year');
 if (yearNode) {
   yearNode.textContent = new Date().getFullYear();
